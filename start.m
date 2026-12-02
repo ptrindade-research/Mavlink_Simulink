@@ -43,8 +43,8 @@ switch option
         Remote_Port = 25000+100*UID+20+(ID-1);
         Local_Port = 14540+(ID-1);
     case 3
-        Remote_IP = ['192.168.1.',num2str(240+ID)];
         ID = input("Drone ID: ");
+        Remote_IP = ['192.168.1.',num2str(240+ID)];
         Remote_Port = 15000+ID;
         Local_Port = 15000+ID;
     case 4

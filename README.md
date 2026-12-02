@@ -75,11 +75,6 @@ take off, hand over to the controller, land and disarm.
 Replace the `Controller` subsystem in `PX4_Control.slx` with your own, and build new models
 from the blocks in `lib/Blocks.slx`.
 
-## Known issue
-
-In `start.m`, option 3 uses the drone ID to build the IP address before asking for it. Enter
-the ID in the workspace first (`ID = 1;`) or move the `input` line up.
-
 ## License
 
 BSD 3-Clause. See [LICENSE](LICENSE).
